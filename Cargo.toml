@@ -1,0 +1,23 @@
+[package]
+name = "glow"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal controller for MSI motherboard LED headers, with a modern egui UI"
+readme = "README.md"
+
+[dependencies]
+eframe = "0.38.0"
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_Security",
+    "Win32_System_Diagnostics_ToolHelp",
+] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,12 @@
+# build output
+/target
+
+# portable OpenRGB copy used as the optional RAM/GPU backend (25 MB of binaries)
+/openrgb
+
+# locally built binaries
+/glow.exe
+/glow-ui.exe
+
+# scratch
+*.png
