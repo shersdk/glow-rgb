@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/glow.png" width="120" alt="glow icon"></p>
+
 # glow
 
 A small Rust program that sets the colours of the LEDs on an **MSI motherboard** —
@@ -134,6 +136,15 @@ board (`MSI_185Byte_Controller.js`) and against the hardware.
 ```powershell
 cargo build --release     # glow.exe + glow-ui.exe
 cargo test                # 14 tests: protocol, framing, colour parsing, SDK parser
+```
+
+The icon is drawn by `tools/make_icon.py` (needs Pillow) and the generated files
+are committed, so a normal build does not need Python. `build.rs` embeds
+`assets/glow.ico` into both executables and the GUI passes the RGBA version to
+the window. Regenerate with:
+
+```powershell
+python tools/make_icon.py
 ```
 
 Source layout:

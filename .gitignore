@@ -8,5 +8,5 @@
 /glow.exe
 /glow-ui.exe
 
-# scratch
-*.png
+# scratch screenshots at the repository root
+/*.png
